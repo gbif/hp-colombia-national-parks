@@ -95,12 +95,25 @@ var siteConfig = {
   "messages": {},
   "occurrenceSearch": {
     "scope": {
-      "type": "in",
-      "key": "publishingOrg",
-      "values": [
-        "760d5f24-4c04-40da-9646-1b2c935da502",
-        "2e7df380-8356-4533-bcb3-5459e23c794e",
-        "8e1a97a0-3ca8-11d9-8439-b8a03c50a862"
+      "type": "and",
+      "predicates": [
+        {
+          "type": "in",
+          "key": "country",
+          "values": [
+            "CO"
+          ]
+        },
+        {
+          "key": "occurrenceStatus",
+          "type": "equals",
+          "value": "PRESENT"
+        },
+        {
+          "type": "equals",
+          "key": "hasGeospatialIssue",
+          "value": "false"
+        }
       ]
     },
     "highlightedFilters": [
@@ -142,7 +155,7 @@ var siteConfig = {
     "mapSettings": {
       "lat": 4.256423432466043,
       "lng": -73.76639776334413,
-      "zoom": 4.911544076366507
+      "zoom": 2
     }
   },
   "collectionSearch": {
@@ -152,6 +165,8 @@ var siteConfig = {
     scope: {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // search filters have the format {field: [values]}
+      displayOnNHCPortal: true,
+      country: 'CO',
       active: true
     },
   },
@@ -162,6 +177,7 @@ var siteConfig = {
     scope: {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // search filters have the format {field: [values]}
+      country: 'CO',
       active: true
     }
   },
@@ -180,11 +196,9 @@ var siteConfig = {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // literature search use the predicate format similar to occurrence search
       "type": "in",
-      "key": "publishingOrganizationKey",
+      "key": "countriesOfCoverage",
       "values": [
-        "760d5f24-4c04-40da-9646-1b2c935da502",
-        "2e7df380-8356-4533-bcb3-5459e23c794e",
-        "8e1a97a0-3ca8-11d9-8439-b8a03c50a862"
+        "CO"
       ]
     }
   }
