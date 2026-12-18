@@ -70,26 +70,26 @@ var siteConfig = {
   },
   "languages": [
     {
-      "code": "en",
-      "localeCode": "en",
-      "label": "English",
-      "default": true,
-      "textDirection": "ltr",
-      "iso3LetterCode": "eng",
-      "cmsLocale": "en-GB",
-      "gbifOrgLocalePrefix": "",
-      "mapTileLocale": "en"
-    },
-    {
       "code": "es",
       "localeCode": "es",
       "label": "Español",
-      "default": false,
+      "default": true,
       "textDirection": "ltr",
       "iso3LetterCode": "spa",
       "cmsLocale": "es-CO",
       "gbifOrgLocalePrefix": "",
       "mapTileLocale": "es"
+    },
+    {
+      "code": "en",
+      "localeCode": "en",
+      "label": "English",
+      "default": false,
+      "textDirection": "ltr",
+      "iso3LetterCode": "eng",
+      "cmsLocale": "en-GB",
+      "gbifOrgLocalePrefix": "",
+      "mapTileLocale": "en"
     }
   ],
   "messages": {},

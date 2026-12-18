@@ -46,14 +46,31 @@ plugins:
 
 remote_theme: gbif/jekyll-hp-base-theme
 
+# THEME SETTINGS (ALL OPTIONAL)
+
+tweets_on_home: false                      # Show Twitter feed of twitter_username on homepage
+
+# for usage in the standard privacy layout
+privacy:
+  name: PNN Colombia
+  domain: colombia-national-parks.hp.gbif.org/
+  contactEmail: atencion.usuario@parquesnacionales.gov.co 
+  helpdeskEmail: atencion.usuario@parquesnacionales.gov.co
+
+# The text for the terms can be changed by adding translations for 'terms', 'acceptTerms' and 'rejectTerms' in `/_data/translations.yml`.
+siteMeasurements:
+  enable: false # When enabled there will be a popup asking the user for their consent. If they accept then the function "attachMeasurements" will be called. You can overwrite this function by adding a file `/_includes/js/measure.js` and replace the function.
+  GA_ID: "G-XXXXXXXX" # Your Google analytics ID. Sometimes they start with UA-XXXXX-X other times with G-XXXXXXXX depending on how you set it up
+  termsVersion: "2027-01-01" # A version number for your terms. If you change this, then the users will see the popup again asking them to confirm/reject anew.
+
 algae:
-  rootLang: en
+  rootLang: es
   # latestPostLimit: 2
   # logo: /assets/images/fungi.svg  # Logo in navbar, will be displayed with 28px height
-  # logoAndTitle: false           # include the title next to the logo
+  logoAndTitle: false           # include the title next to the logo
   archive_permalink: /news/       # Permalink of page using archive.html layout, required when using post categories
   style:
-    # square: false               # Should corners be square or rounded
+    square: false               # Should corners be square or rounded
     colors:
       primary: "#95c156"          # Primary color of your brand. Use HEX code. Used for buttons and links
       links: "#0056b3"          # What color should links have. Use a HEX code. DEfault is primary color. 
@@ -63,6 +80,7 @@ algae:
     # color: "tomato"             # What color should the navbar be?
     # hasWhiteText: true          # Should the text color be white?
     # floating: true
+  hideHelper: true
 
 useSharedLibrary: true # Use the new component library
 updateTranslationMenuOnWidgetEvents: true # Notice that this feature requires urls for widgets to be the same across languages (except for a language prefix)
@@ -100,7 +118,7 @@ defaults:
       path: "" # an empty string here means all files in the project
     values:
       layout: "page" # So by default any page will use the layout "page"
-      lang: en # And have the default language english
+      lang: es # And have the default language spanish
   - scope:
       path: "_posts" # an empty string here means all files in the project
     values:
@@ -108,13 +126,13 @@ defaults:
       permalink: "/post/:year/:slug/"   # Use /post/yyyy/{filename}/ as permalink for all posts
   
   - scope:
-      path: "es/" # For anything in the "es" folder the default is to set the lang frontMatter property to "es" . this should be deleted or adapted to your site if you support other languages
+      path: "en/" # For anything in the "en" folder the default is to set the lang frontMatter property to "en" . this should be deleted or adapted to your site if you support other languages
     values:
-      lang: es
+      lang: en
   - scope:
-      path: "_posts/es" # our subfolder in posts for spanish translation of news items
+      path: "_posts/en" # our subfolder in posts for english translation of news items
     values:
       layout: "post"
-      permalink: "/es/post/:year/:slug/"   # Use /es/post/yyyy/{filename}/ as permalink for all posts
-      lang: es # And have the default language in that folder be spanish
+      permalink: "/en/post/:year/:slug/"   # Use /en/post/yyyy/{filename}/ as permalink for all posts
+      lang: en # And have the default language in that folder be english
   

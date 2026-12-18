@@ -1,18 +1,18 @@
 # Navigation configuration
-# You should create one of these files for each language you support. E.g. /_data/es/navigation.yml for the spanish version of the menu
+# You should create one of these files for each language you support. E.g. /_data/en/navigation.yml for the spanish version of the menu
 # Links listed below will be included in your site's navbar (navigation at the top)
 
-- text: Data
+- text: Datos
   menu: 
-  - text: Occurrences
+  - text: Registros biológicos
     href: /occurrence/search
-  - text: Datasets
+  - text: Conjuntos de datos
     href: /dataset/search
-  - text: Collections
+  - text: Colecciones
     href: /collection/search
-  - text: Literature
+  - text: Literatura
     href: /literature/search
-- text: Links
+- text: Enlaces
   menu: # Dropdown menu (one level deep only)
   - text: Base theme demo
     href: https://hp-base-theme.gbif-staging.org/
@@ -26,5 +26,5 @@
     href: https://guides.github.com/features/mastering-markdown/
   - text: YAML tutorial
     href: https://dev.to/paulasantamaria/introduction-to-yaml-125f
-- text: News
+- text: Noticias
   href: /news/

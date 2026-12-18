@@ -1,4 +1,5 @@
 ---
+lang: en
 lang-ref: home
 layout: home
 title: PNN-Col data Test site
@@ -8,18 +9,18 @@ imageLicense: None for this image
 height: 70vh
 cta:
   - text: Occurrences
-    href: /occurrence/search
+    href: /en/occurrence/search
     isPrimary: true # this will break as it is illegal yaml
   - text: View map
-    href: /occurrence/search?view=map
-permalink: /
+    href: /en/occurrence/search?view=map
+permalink: /en
 ---
 
-Minimal configuration for testing site.
+Minimal configuration for testing site in two languages (en/es)
 
 Filter for occurrences:
 
-1. All occurrences with `country` is `CO`
+1. All occurrences from GBIF.org with `country` is Colombia (`CO`)
 2. _AND_ `occurrenceStatus` is `PRESENT`
 3. _AND_ `hasGeospatialIssue` is `false` (All occurrences have valid coordinates for Colombia)
 4. _OR_ the occurrence is within a PNN area (RUNAP 2024)
