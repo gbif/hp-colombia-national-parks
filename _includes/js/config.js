@@ -48,8 +48,8 @@ var siteConfig = {
     "LITERATURE"
   ],
   "dataHeader": {
-    "enableApiPopup": false,
-    "enableInfoPopup": false
+    "enableApiPopup": true,
+    "enableInfoPopup": true
   },
   "theme": {
     "primary": themeStyle.colors.primary,
@@ -81,15 +81,15 @@ var siteConfig = {
       "mapTileLocale": "en"
     },
     {
-      "code": "da",
-      "localeCode": "da",
-      "label": "Dansk",
+      "code": "es",
+      "localeCode": "es",
+      "label": "Español",
       "default": false,
       "textDirection": "ltr",
-      "iso3LetterCode": "dan",
-      "cmsLocale": "en-GB",
+      "iso3LetterCode": "spa",
+      "cmsLocale": "es-CO",
       "gbifOrgLocalePrefix": "",
-      "mapTileLocale": "en"
+      "mapTileLocale": "es"
     }
   ],
   "messages": {},
@@ -140,8 +140,8 @@ var siteConfig = {
       "download"
     ],
     "mapSettings": {
-      "lat": 52,
-      "lng": 12,
+      "lat": 4.256423432466043,
+      "lng": -73.76639776334413,
       "zoom": 4.911544076366507
     }
   },

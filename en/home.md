@@ -1,8 +1,8 @@
 ---
 lang-ref: home
 layout: home
-title: My headline
-description: Lorem markdownum spatium limes indefessus neque *at* orat aestuat
+title: PNN-Col data Test site
+description: Test site for PNN Colombia Hosted Portal
 background: /assets/images/placeholders/templates/w1600h800.png
 imageLicense: None for this image
 height: 70vh
@@ -10,19 +10,21 @@ cta:
   - text: Occurrences
     href: /occurrence/search
     isPrimary: true # this will break as it is illegal yaml
-  - text: Datasets
-    href: /dataset/search
+  - text: View map
+    href: /occurrence/search?view=map
 permalink: /
 ---
 
-Edit `/home.md` to change the text.
+Minimal configuration for testing site.
 
-Lorem markdownum spatium limes indefessus neque *at* orat aestuat, quicquam ne
-flavusque omnibus, virginis socerque sparsos vidimus eundem. Sustinet **ramo
-pontum ut** avus quamquam de trabes vestemque cruorem tremor.
+Filter for occurrences:
 
-Viscera mercibus isdem hebetarat undas! Iubet ora ire unum telis adicit, si
-Telephus *valent*, instructo refers. Ille **est resque**, sic ruris erit ante
-profana detegeret. Et cogor tractus arboribus prensurum praesens memorantur
-neque inplet iussus temeraria merui **fas ecce** aethera dixit fieretque [plura
-tollebat altius](http://virgineusque.net/est.html).
+1. All occurrences with `country` is `CO`
+2. _AND_ `occurrenceStatus` is `PRESENT`
+3. _AND_ `hasGeospatialIssue` is `false` (All occurrences have valid coordinates for Colombia)
+4. _OR_ the occurrence is within a PNN area (RUNAP 2024)
+
+For PNN occurrences within Colombia, two strategies can be used:
+
+1. The data should include a DwC term for the protected area, and filters should be applied to that field. This is difficult to implement, since the datasets must be modified, and given the scope of the query (Colombia), several publishers would need to update their datasets.
+2. By coordinate. This is the fastest method and the one implemented on this hosted portal. It queries what is within each of the 66 areas, according to RUNAP 2024, which are defined by WKT. It has the “problem” that it relies on the coordinate of the occurrence.

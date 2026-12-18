@@ -19,26 +19,24 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Template_site # the title of your site should go here
-email: your-email@example.com
+title: PNN-Col # the title of your site should go here
+email: atencion.usuario@parquesnacionales.gov.co
 description: >- # this means to ignore newlines (until baseurl:)
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Explora los fascinantes Parques Nacionales Naturales de Colombia y maravillas naturales. Planifica tu ecoturismo y senderismo en áreas protegidas, contribuyendo a la conservación de la naturaleza en Colombia.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://colombia-national-parks.hp.gbif.org/" # the base hostname & protocol for your site, e.g. http://example.com
 
 # SOCIAL PROFILES that will show in the footer
-email: info@gbif.org                                      # Social icon in footer
-twitter_username: yourname # if you have an account you want to link to. Else comment this line out
-github_username:  yourname # if you have an account you want to link to. Else comment this line out
-bluesky_username: yourname.org                            # Social icon in footer
-youtube_username: yourname                              # Social icon in footer
-facebook_username: yourname                             # Social icon in footer
-flickr_username: yourname                               # Social icon in footer
-instagram_username: yourname                              # Social icon in footer
-mastodon_url: https://something.goes/@here                # Social icon in footer
-linkedin_url: https://www.linkedin.com/company/yourname # Social icon in footer
+email: atencion.usuario@parquesnacionales.gov.co                                      # Social icon in footer
+twitter_username: parquescolombia # if you have an account you want to link to. Else comment this line out
+#github_username:  yourname # if you have an account you want to link to. Else comment this line out
+#bluesky_username: yourname.org                            # Social icon in footer
+youtube_username: ParquesNaturales1                              # Social icon in footer
+facebook_username: ParquesNacionalesNaturalesdeColombia                             # Social icon in footer
+#flickr_username: yourname                               # Social icon in footer
+instagram_username: parquescolombia                              # Social icon in footer
+#mastodon_url: https://something.goes/@here                # Social icon in footer
+linkedin_url: https://www.linkedin.com/company/parques-colombia/ # Social icon in footer
 
 # Build settings
 theme: minima
@@ -57,8 +55,8 @@ algae:
   style:
     # square: false               # Should corners be square or rounded
     colors:
-      primary: "#fa5e97"          # Primary color of your brand. Use HEX code. Used for buttons and links
-      # links: "#fa5e97"          # What color should links have. Use a HEX code. DEfault is primary color. 
+      primary: "#95c156"          # Primary color of your brand. Use HEX code. Used for buttons and links
+      links: "#0056b3"          # What color should links have. Use a HEX code. DEfault is primary color. 
     coloredHeadlineLinks: false   # If a headline is a link, then use the link color. Default is true. 
   navbar:                         # RELATED TO NAVIGATION BAR
     # brandBackground: yellow     # Define a custom background for the logo/title in the top navigation bar
@@ -120,91 +118,3 @@ defaults:
       permalink: "/es/post/:year/:slug/"   # Use /es/post/yyyy/{filename}/ as permalink for all posts
       lang: es # And have the default language in that folder be spanish
   
-  - scope:
-      path: "fr/"
-    values:
-      lang: fr
-  - scope:
-      path: "_posts/fr"
-    values:
-      layout: "post"
-      permalink: "/fr/post/:year/:slug/"
-      lang: fr
-
-  - scope:
-      path: "ar/"
-    values:
-      lang: ar
-  - scope:
-      path: "_posts/ar"
-    values:
-      layout: "post"
-      permalink: "/ar/post/:year/:slug/"
-      lang: ar
-  
-  - scope:
-      path: "ja/"
-    values:
-      lang: ja
-  - scope:
-      path: "_posts/ja"
-    values:
-      layout: "post"
-      permalink: "/ja/post/:year/:slug/"
-      lang: ja
-
-  - scope:
-      path: "ru/"
-    values:
-      lang: ru
-  - scope:
-      path: "_posts/ru"
-    values:
-      layout: "post"
-      permalink: "/ru/post/:year/:slug/"
-      lang: ru
-
-  - scope:
-      path: "zh/"
-    values:
-      lang: zh
-  - scope:
-      path: "_posts/zh"
-    values:
-      layout: "post"
-      permalink: "/zh/post/:year/:slug/"
-      lang: zh
-
-      
-  - scope:
-      path: "zh-tw/"
-    values:
-      lang: zh-tw
-  - scope:
-      path: "_posts/zh-tw"
-    values:
-      layout: "post"
-      permalink: "/zh-tw/post/:year/:slug/"
-      lang: zh-tw
-
-  - scope:
-      path: "it/"
-    values:
-      lang: it
-  - scope:
-      path: "_posts/it"
-    values:
-      layout: "post"
-      permalink: "/it/post/:year/:slug/"
-      lang: it
-
-  - scope:
-      path: "da/"
-    values:
-      lang: da
-  - scope:
-      path: "_posts/da"
-    values:
-      layout: "post"
-      permalink: "/da/post/:year/:slug/"
-      lang: da
